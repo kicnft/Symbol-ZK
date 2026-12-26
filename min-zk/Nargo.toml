@@ -1,0 +1,6 @@
+[package]
+name = "min_zk"
+type = "bin"
+authors = []
+
+[dependencies]
